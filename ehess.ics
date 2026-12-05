@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:014fad0a29845f065d449a62774e1eb5@conferences
-DTSTAMP:20261204T050612Z
+DTSTAMP:20261205T131034Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261206
 SUMMARY:L'ennemi intérieur et la Nation : spectacle "la Marseillaise en bref" d'après les travaux de Gérard Noiriel
@@ -18,7 +18,7 @@ URL:https://www.ehess.fr/jcms/321836_JEvent/fr/l-ennemi-interieur-et-la-nation-s
 END:VEVENT
 BEGIN:VEVENT
 UID:b6dc0c1a0fe94a8bab49493d61965c80@conferences
-DTSTAMP:20261204T050612Z
+DTSTAMP:20261205T131034Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261206
 SUMMARY:Karl Mannheim et la sociologie aujourd’hui
@@ -27,18 +27,8 @@ DESCRIPTION:Catégorie : Journé(e) d'études\nAccès : Gratuit sur inscription\
 URL:https://www.ehess.fr/jcms/319671_JEvent/fr/karl-mannheim-et-la-sociologie-aujourd-hui
 END:VEVENT
 BEGIN:VEVENT
-UID:73175dee36fc1fb915c12c323749ef35@conferences
-DTSTAMP:20261204T050612Z
-DTSTART:20261204T173000Z
-DTEND:20261204T200000Z
-SUMMARY:Une histoire de Paris. Pollutions\, économie & inégalités environnementales aux XVIIIᵉ et XIXᵉ siècles
-LOCATION:Médiathèque Jean-Pierre Melville 79 Rue Nationale\, 75013 Paris
-DESCRIPTION:Catégorie : Conférence\, EHESS\, Rencontre\nAccès : Entrée libre\nAnimée par Thomas Le Roux\, la rencontre se consacre à l'histoire des pollutions industrielles\, aux dynamiques économiques et aux inégalités environnementales — territoriales\, sociales mais aussi de genre — aux XVIIIe et XIXe siècles. À travers une histoire de Paris aux échos contemporains\, Thomas Le\nLien : https://www.ehess.fr/jcms/317433_JEvent/fr/une-histoire-de-paris-pollutions-economie-inegalites-environnementales-aux-xviii-et-xix-siecles
-URL:https://www.ehess.fr/jcms/317433_JEvent/fr/une-histoire-de-paris-pollutions-economie-inegalites-environnementales-aux-xviii-et-xix-siecles
-END:VEVENT
-BEGIN:VEVENT
 UID:015031ac8a7ddea9aa3ceb1b4016c799@conferences
-DTSTAMP:20261204T050612Z
+DTSTAMP:20261205T131034Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270108
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -48,7 +38,7 @@ URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm-pens
 END:VEVENT
 BEGIN:VEVENT
 UID:501851d1eae74af05dba185626f2c88b@conferences
-DTSTAMP:20261204T050612Z
+DTSTAMP:20261205T131034Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
 SUMMARY:Écologismes des guerres et des conflits au Moyen-Orient et en Méditerranée
@@ -58,7 +48,7 @@ URL:https://www.ehess.fr/jcms/319184_JEvent/fr/ecologismes-des-guerres-et-des-co
 END:VEVENT
 BEGIN:VEVENT
 UID:491771049afea96dbb7a540c81fbb6e5@conferences
-DTSTAMP:20261204T050612Z
+DTSTAMP:20261205T131034Z
 DTSTART:20261209T110000Z
 DTEND:20261209T123000Z
 SUMMARY:Atelier-rencontre de l'IISMM "Changer d’alphabet. Turquie 1850-1950"
@@ -68,7 +58,7 @@ URL:https://www.ehess.fr/jcms/302060_JEvent/fr/atelier-rencontre-de-l-iismm-chan
 END:VEVENT
 BEGIN:VEVENT
 UID:b490e761b9640ce89eea4caf47e94d89@conferences
-DTSTAMP:20261204T050612Z
+DTSTAMP:20261205T131034Z
 DTSTART:20261215T080000Z
 DTEND:20261215T180000Z
 SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles actrices et quels acteurs\, quels enjeux ?

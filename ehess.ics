@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:015031ac8a7ddea9aa3ceb1b4016c799@conferences
-DTSTAMP:20261206T131027Z
+DTSTAMP:20261207T145917Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270108
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -18,7 +18,7 @@ URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm-pens
 END:VEVENT
 BEGIN:VEVENT
 UID:501851d1eae74af05dba185626f2c88b@conferences
-DTSTAMP:20261206T131027Z
+DTSTAMP:20261207T145917Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
 SUMMARY:Écologismes des guerres et des conflits au Moyen-Orient et en Méditerranée
@@ -28,7 +28,7 @@ URL:https://www.ehess.fr/jcms/319184_JEvent/fr/ecologismes-des-guerres-et-des-co
 END:VEVENT
 BEGIN:VEVENT
 UID:491771049afea96dbb7a540c81fbb6e5@conferences
-DTSTAMP:20261206T131027Z
+DTSTAMP:20261207T145917Z
 DTSTART:20261209T110000Z
 DTEND:20261209T123000Z
 SUMMARY:Atelier-rencontre de l'IISMM "Changer d’alphabet. Turquie 1850-1950"
@@ -38,7 +38,7 @@ URL:https://www.ehess.fr/jcms/302060_JEvent/fr/atelier-rencontre-de-l-iismm-chan
 END:VEVENT
 BEGIN:VEVENT
 UID:b490e761b9640ce89eea4caf47e94d89@conferences
-DTSTAMP:20261206T131027Z
+DTSTAMP:20261207T145917Z
 DTSTART:20261215T080000Z
 DTEND:20261215T180000Z
 SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles actrices et quels acteurs\, quels enjeux ?

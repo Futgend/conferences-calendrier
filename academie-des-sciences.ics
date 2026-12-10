@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:8d743c8e03064f057806fdcb1d5fa4bb@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20260929T164500Z
 DTEND:20260929T200000Z
 SUMMARY:Avant-Première - Femmes de Sciences saison 2
@@ -18,7 +18,7 @@ URL:https://www.academie-sciences.fr/avant-premiere-femmes-de-sciences-saison-2
 END:VEVENT
 BEGIN:VEVENT
 UID:c5da493e33456aa537ac0fc246da1690@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261013T123000Z
 DTEND:20261013T150000Z
 SUMMARY:Innovation thérapeutique
@@ -28,7 +28,7 @@ URL:https://www.academie-sciences.fr/innovation-therapeutique
 END:VEVENT
 BEGIN:VEVENT
 UID:c436ec329c13fe55bb2f07710c54ddf1@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261020T163000Z
 DTEND:20261020T180000Z
 SUMMARY:Les Grands Entretiens - Laure Saint-Raymond - Comment changer l'école ?
@@ -38,7 +38,7 @@ URL:https://www.academie-sciences.fr/les-grands-entretiens-laure-saint-raymond-c
 END:VEVENT
 BEGIN:VEVENT
 UID:a3eda1a4f24deeaea0706c5b1ecccd9e@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261103T133000Z
 DTEND:20261103T160000Z
 SUMMARY:Remise de la Grande Médaille de l'Académie des sciences
@@ -48,7 +48,7 @@ URL:https://www.academie-sciences.fr/remise-de-la-grande-medaille-de-lacademie-d
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c9f242c6b73c0ef272b64e2b4abab0@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261117T130000Z
 DTEND:20261117T163000Z
 SUMMARY:Viruses as Agents of Eukaryotic Genome Evolution
@@ -58,7 +58,7 @@ URL:https://www.academie-sciences.fr/viruses-agents-eukaryotic-genome-evolution
 END:VEVENT
 BEGIN:VEVENT
 UID:a02b38b468498063d96397ce08fec20d@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261120T080000Z
 DTEND:20261120T180000Z
 SUMMARY:Séquençage du génome humain : 25 ans après
@@ -68,7 +68,7 @@ URL:https://www.academie-sciences.fr/sequencage-du-genome-humain-25-ans-apres
 END:VEVENT
 BEGIN:VEVENT
 UID:d846066253b088539c19ee216d303f1c@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261125T090000Z
 DTEND:20261125T113000Z
 SUMMARY:Conférence des lauréats du Prix Maurice Audin 2026
@@ -78,7 +78,7 @@ URL:https://www.academie-sciences.fr/conference-des-laureats-du-prix-maurice-aud
 END:VEVENT
 BEGIN:VEVENT
 UID:ac8afc1c12d6cb8c2313212ec609bc6f@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261201T130000Z
 DTEND:20261201T161500Z
 SUMMARY:Prédictabilité\, que peut-on prévoir ?
@@ -88,22 +88,32 @@ URL:https://www.academie-sciences.fr/predictabilite-que-peut-prevoir
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c131e48a1a9947878ff8920eb74555@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261208T170000Z
 DTEND:20261208T180000Z
 SUMMARY:Rencontre avec Mickael Tanter
 LOCATION:Grande salle des séances - Institut de France - 23 quai de Conti
-DESCRIPTION:Type : Rencontres\nPublic : Tous publics\nInscription : Inscriptions ouvertes\nDe la physique des ondes au fonctionnement du corps humain\nLien : https://www.academie-sciences.fr/rencontre-avec-mickael-tanter
+DESCRIPTION:Type : Rencontres\nPublic : Tous publics\nInscription : Inscriptions closes\nDe la physique des ondes au fonctionnement du corps humain\nLien : https://www.academie-sciences.fr/rencontre-avec-mickael-tanter
 URL:https://www.academie-sciences.fr/rencontre-avec-mickael-tanter
 END:VEVENT
 BEGIN:VEVENT
 UID:1dfa6c13abcd476c2db28b09845d7282@conferences
-DTSTAMP:20261209T174729Z
+DTSTAMP:20261210T192807Z
 DTSTART:20261214T180000Z
 DTEND:20261214T191500Z
 SUMMARY:Nanorumeurs
 LOCATION:Théâtre de la Ville - Sarah Bernhardt Studio
 DESCRIPTION:Public : Tous publics\nInscription : Inscriptions ouvertes\nEt si une information scientifique circulait de bouche à oreille\, comme dans un immense téléphone sans fil ? Que resterait-il du message initial après être passé de personne en personne ?\nLien : https://www.academie-sciences.fr/nanorumeurs
 URL:https://www.academie-sciences.fr/nanorumeurs
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d4c671dcdec3faddc4d9bda0ea4055@conferences
+DTSTAMP:20261210T192807Z
+DTSTART:20270203T090000Z
+DTEND:20270203T110000Z
+SUMMARY:Paris Saclay Summit - 2027
+LOCATION:Centrale Supélec
+DESCRIPTION:Type : Colloques\nPublic : Scientifiques & chercheurs\nInscription : Inscriptions à venir\nLe grand sommet annuel de la science et de l'innovation\, organisé sur le campus de Paris-Saclay. Rendez-vous les 3 et 4 février 2027 à CentraleSupélec pour l'édition 2027 « Choose Science ».\nLien : https://www.academie-sciences.fr/paris-saclay-summit-2027
+URL:https://www.academie-sciences.fr/paris-saclay-summit-2027
 END:VEVENT
 END:VCALENDAR

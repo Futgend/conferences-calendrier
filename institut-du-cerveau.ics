@@ -7,18 +7,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:baa05db0bf3b9edc5e23117013d7014a@conferences
-DTSTAMP:20261210T192809Z
-DTSTART:20261210T073000Z
-DTEND:20261210T170000Z
-SUMMARY:Journée d’histoire des neurosciences : La dégénérescence
-LOCATION:Institut du Cerveau
-DESCRIPTION:Catégorie : Conférences Sciences\, art et culture\nLa dégénérescence\, histoire d’un concept d’hier à aujourd’hui le Jeudi 10 décembre 2026 à l'Institut du Cerveau\nLien : https://institutducerveau.org/agenda/journee-dhistoire-neurosciences-degenerescence
-URL:https://institutducerveau.org/agenda/journee-dhistoire-neurosciences-degenerescence
-END:VEVENT
-BEGIN:VEVENT
 UID:9430e60474dd12734b77cd3f34ac0ed3@conferences
-DTSTAMP:20261210T192809Z
+DTSTAMP:20261211T204100Z
 DTSTART:20270121T170000Z
 DTEND:20270121T180000Z
 SUMMARY:L'Illusion
@@ -28,7 +18,7 @@ URL:https://institutducerveau.org/agenda/lillusion
 END:VEVENT
 BEGIN:VEVENT
 UID:7664bf0d9de4a4693a51bb88a4097a4c@conferences
-DTSTAMP:20261210T192809Z
+DTSTAMP:20261211T204100Z
 DTSTART:20270318T170000Z
 DTEND:20270318T180000Z
 SUMMARY:La dépression
@@ -37,13 +27,53 @@ DESCRIPTION:Catégorie : Conférences Sciences\, art et culture\nAussi à distan
 URL:https://institutducerveau.org/agenda/depression
 END:VEVENT
 BEGIN:VEVENT
+UID:f3c1fb1bdf6350d71bd53e75e8efe0e8@conferences
+DTSTAMP:20261211T204100Z
+DTSTART:20270420T074500Z
+DTEND:20270420T100000Z
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau : la dépression
+LOCATION:Institut du Cerveau
+DESCRIPTION:Catégorie : Matinales de l'Institut du Cerveau\nAussi à distance\nRendez-vous le 20 avril de 9h45 à 12h00 pour découvrir les avancées sur la dépression. Cette conférence permettra de mieux comprendre la dépression\, ses symptômes\, et les traitements disponibles\, tout en découvrant les études récentes sur les antidépresseurs à action rapide\, les biomarqueurs sanguins et leurs utilités.\nLien : https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau-depression
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau-depression
+END:VEVENT
+BEGIN:VEVENT
 UID:16aa8241d003ebba31d43072833e3ed1@conferences
-DTSTAMP:20261210T192809Z
+DTSTAMP:20261211T204100Z
 DTSTART:20270520T160000Z
 DTEND:20270520T170000Z
 SUMMARY:La mémoire dans tous ses états
 LOCATION:Institut du Cerveau
 DESCRIPTION:Catégorie : Conférences Sciences\, art et culture\nAussi à distance\nJeudi 20 mai avec Bruno DUBOIS\, Neurologue et Directeur du CERMAD\nLien : https://institutducerveau.org/agenda/memoire-dans-tous-ses-etats
 URL:https://institutducerveau.org/agenda/memoire-dans-tous-ses-etats
+END:VEVENT
+BEGIN:VEVENT
+UID:90525523e39f6ce359972e0ea3db92d3@conferences
+DTSTAMP:20261211T204100Z
+DTSTART:20270624T074500Z
+DTEND:20270624T100000Z
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau : les tumeurs cérébrales malignes
+LOCATION:Institut du Cerveau
+DESCRIPTION:Catégorie : Matinales de l'Institut du Cerveau\nAussi à distance\nMéningiomes\, gliomes… quels sont les types de tumeurs et les mécanismes en jeu ? Trois spécialistes présenteront ces tumeurs\, les dernières avancées de la recherche\, ainsi que deux projets innovants pour mieux les comprendre et les prendre en charge.\nLien : https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau-tumeurs-cerebrales-malignes
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau-tumeurs-cerebrales-malignes
+END:VEVENT
+BEGIN:VEVENT
+UID:cccdb488ea2be006791de8d7aacdc1aa@conferences
+DTSTAMP:20261211T204100Z
+DTSTART:20271005T074500Z
+DTEND:20271005T100000Z
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau : le sommeil\, révélateur de maladies neurodégénératives
+LOCATION:Institut du Cerveau
+DESCRIPTION:Catégorie : Matinales de l'Institut du Cerveau\nAussi à distance\nLe sommeil occupe un tiers de notre vie\, et pourtant il reste mystérieux. Cette conférence décryptera ce qui se joue dans le cerveau pendant la nuit\, les liens entre sommeil et maladies neurodégénératives\, ainsi que ces moments où le sommeil empiète sur l'éveil.\nLien : https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau-sommeil-revelateur-maladies-neurodegeneratives
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau-sommeil-revelateur-maladies-neurodegeneratives
+END:VEVENT
+BEGIN:VEVENT
+UID:2129b5d5b13ba34dda540a1929469d6b@conferences
+DTSTAMP:20261211T204100Z
+DTSTART:20271130T084500Z
+DTEND:20271130T110000Z
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau
+LOCATION:Institut du Cerveau
+DESCRIPTION:Catégorie : Matinales de l'Institut du Cerveau\nAussi à distance\nComment notre cerveau décide-t-il d'agir ? De la définition de la motivation aux modèles mathématiques qui l'expliquent\, cette conférence explorera aussi la confiance en soi\, un moteur essentiel de nos choix quotidiens et de notre santé mentale.\nLien : https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cerveau
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:015031ac8a7ddea9aa3ceb1b4016c799@conferences
-DTSTAMP:20261214T204001Z
+DTSTAMP:20261216T001140Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270108
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -17,18 +17,8 @@ DESCRIPTION:Catégorie : Rencontre\, Table ronde\nAccès : Gratuit sur inscripti
 URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm-penser-le-droit-et-l-etat-en-iran
 END:VEVENT
 BEGIN:VEVENT
-UID:743f051b312d488316ce1dd5f9e65157@conferences
-DTSTAMP:20261214T204001Z
-DTSTART:20261214T230000Z
-DTEND:20261215T010000Z
-SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles actrices et acteurs\, quels enjeux ?
-LOCATION:EHESS - Paris 54 boulevard Raspail\, 75006 Paris
-DESCRIPTION:Catégorie : Journé(e) d'études\nAccès : Entrée libre\nCette journée vise à interroger la pluralité des violences en milieu éducatif ainsi que leurs différents registres (physique\, psychologique\, moral). Elle entend analyser les mécanismes sociaux et institutionnels qui ont favorisé leur banalisation\, mais aussi ceux qui ont permis leur mise en visibili\nLien : https://www.ehess.fr/jcms/268470_JEvent/fr/les-violences-en-milieux-educatifs-quelle-histoire-quelles-actrices-et-acteurs-quels-enjeux
-URL:https://www.ehess.fr/jcms/268470_JEvent/fr/les-violences-en-milieux-educatifs-quelle-histoire-quelles-actrices-et-acteurs-quels-enjeux
-END:VEVENT
-BEGIN:VEVENT
 UID:d85dd13dc2c615f5ac9db2663d945f10@conferences
-DTSTAMP:20261214T204001Z
+DTSTAMP:20261216T001140Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270611
 SUMMARY:Exposition Bourdieu In Fieri

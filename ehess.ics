@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:015031ac8a7ddea9aa3ceb1b4016c799@conferences
-DTSTAMP:20261216T151601Z
+DTSTAMP:20261217T105316Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270108
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -18,10 +18,10 @@ URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm-pens
 END:VEVENT
 BEGIN:VEVENT
 UID:d85dd13dc2c615f5ac9db2663d945f10@conferences
-DTSTAMP:20261216T151601Z
+DTSTAMP:20261217T105316Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270611
-SUMMARY:Exposition Bourdieu In Fieri
+SUMMARY:Exposition Bourdieu\, In Fieri
 LOCATION:EHESS - Paris 54 boulevard Raspail\, 75006 Paris
 DESCRIPTION:Catégorie : Exposition\nAccès : Entrée libre\nOrganisé par le Centre européen de sociologie et de science politique (CESSP)\, en partenariat avec l’École des hautes études en sciences sociales (EHESS)\, la Fondation Maison des sciences de l’homme (FMSH)\, le CNRS\, l’Univ. Paris 1 Panthéon Sorbonne et le Campus Condorcet Cette exposition s’inscrit \nLien : https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri
 URL:https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri

@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:015031ac8a7ddea9aa3ceb1b4016c799@conferences
-DTSTAMP:20261217T105316Z
+DTSTAMP:20261218T102651Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270108
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -17,8 +17,18 @@ DESCRIPTION:Catégorie : Rencontre\, Table ronde\nAccès : Gratuit sur inscripti
 URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm-penser-le-droit-et-l-etat-en-iran
 END:VEVENT
 BEGIN:VEVENT
+UID:5d662603bb1758459bbb2b98e41be7c5@conferences
+DTSTAMP:20261218T102651Z
+DTSTART:20270119T163000Z
+DTEND:20270119T183000Z
+SUMMARY:"La sociologie aux risques de l’Afrique épistémique"\, de Rémy Bazenguissa Ganga
+LOCATION:Campus Condorcet - Centre des colloques Place du Front populaire\, 93322 Aubervilliers cedex
+DESCRIPTION:Catégorie : Conférence\nAccès : Entrée libre\nCycle de conférences Marc Bloch 2027\nLien : https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-de-l-afrique-epistemique-de-remy-bazenguissa-ganga
+URL:https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-de-l-afrique-epistemique-de-remy-bazenguissa-ganga
+END:VEVENT
+BEGIN:VEVENT
 UID:d85dd13dc2c615f5ac9db2663d945f10@conferences
-DTSTAMP:20261217T105316Z
+DTSTAMP:20261218T102651Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270611
 SUMMARY:Exposition Bourdieu\, In Fieri

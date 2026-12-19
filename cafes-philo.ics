@@ -7,8 +7,28 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:54fd471d75cadaa8a4cbd7f95adb7245@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260103T100000Z
+DTEND:20260103T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:e000bcf46800c05c4b994fdccd4d5669@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260103T100000Z
+DTEND:20260103T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:03cb161bbc1a3998eb78c83bd6fcdcd7@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260104T100000Z
 DTEND:20260104T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -18,7 +38,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:ef837d5c63219907bc5894e65c198969@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260104T100000Z
 DTEND:20260104T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -27,8 +47,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:4a8158d510ed10c6a649360bc54dfbc4@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260110T100000Z
+DTEND:20260110T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:2347fe9671be25799fce65e898a24849@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260110T100000Z
+DTEND:20260110T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:de2d71ed7ca0b24abce992b1ba8100f8@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260111T100000Z
 DTEND:20260111T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -38,7 +78,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:d592b6a5540549b96bbc9d9a11561906@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260111T100000Z
 DTEND:20260111T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -47,8 +87,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:2b7dabda03c236f54239d5322be80e5d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260117T100000Z
+DTEND:20260117T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:648f8595471ba4c74cb076c694d58d9a@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260117T100000Z
+DTEND:20260117T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:59a4755a0147548345404626c4845707@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260118T100000Z
 DTEND:20260118T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -58,7 +118,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:1b9e95f049ba2142cd43b6228b71880c@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260118T100000Z
 DTEND:20260118T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -67,8 +127,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:72d5afc0a0a587e70395284dfacd5e4f@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260124T100000Z
+DTEND:20260124T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:2a292cf335652a616b2ecaa2e56a9255@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260124T100000Z
+DTEND:20260124T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:24256928e25567796ba9464181eaa30c@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260125T100000Z
 DTEND:20260125T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -78,7 +158,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:40f58fe938d8907e8412727e811430b9@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260125T100000Z
 DTEND:20260125T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -87,8 +167,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:4f74c99926255e1adea233a62245cb0f@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260131T100000Z
+DTEND:20260131T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:4ad4e44321de6c8dd6a18a42c592fc67@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260131T100000Z
+DTEND:20260131T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:c8a74cd3f36c10d0c0de7a20b0985f46@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260201T100000Z
 DTEND:20260201T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -98,7 +198,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:c0e639cc648bb3e1215e8e485c07be0a@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260201T100000Z
 DTEND:20260201T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -107,8 +207,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:59bac891183bb88cfaa48aaf557a83db@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260207T100000Z
+DTEND:20260207T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:6218654add0874ed3ccf36d1357beace@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260207T100000Z
+DTEND:20260207T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:f427a0590b3bd691c769aae2bbef5a1b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260208T100000Z
 DTEND:20260208T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -118,7 +238,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:a6a2e941b85681f8c795058ea52f0bcb@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260208T100000Z
 DTEND:20260208T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -127,8 +247,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:e654c934305bde558b878a7008b11769@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260214T100000Z
+DTEND:20260214T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:2d38079e8cabeda4cebb490c1e45fa5f@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260214T100000Z
+DTEND:20260214T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:af66267dff559fffd1ca9ea197f66cee@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260215T100000Z
 DTEND:20260215T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -138,7 +278,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:9e5a7a5474ffd87ec591c61b9337939a@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260215T100000Z
 DTEND:20260215T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -147,8 +287,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:272c1970ebaea1b6b994fb72a0c4f2fe@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260221T100000Z
+DTEND:20260221T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:55c54dbb6e8ba62ee9c1ebc8655cc918@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260221T100000Z
+DTEND:20260221T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:82069d1f92f66c57d8251d74ddc57671@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260222T100000Z
 DTEND:20260222T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -158,7 +318,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:075d3a0f5d65bd79f56826c7858f97ed@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260222T100000Z
 DTEND:20260222T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -167,8 +327,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:b54f6522fbbe186d8949b20ec700dad5@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260228T100000Z
+DTEND:20260228T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:02e0ee393212617b90734692bf341606@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260228T100000Z
+DTEND:20260228T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:3b2c3ce4b30d4ea7eccb8f66e9b64d39@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260301T100000Z
 DTEND:20260301T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -178,7 +358,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:8f8f9728cdac8e0e8a15ef963332d22e@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260301T100000Z
 DTEND:20260301T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -187,8 +367,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:b5b60af0caa40f190248749b61226f0e@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260307T100000Z
+DTEND:20260307T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:46be19f3b4106f1c5a337a0452c3e474@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260307T100000Z
+DTEND:20260307T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:115788a3dc3b131a2595cb938535c1a5@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260308T100000Z
 DTEND:20260308T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -197,8 +397,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:86e7e30cfaa57c42798c7131ee9e480d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260314T100000Z
+DTEND:20260314T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:0b7d757cd469700463b793f897137b94@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260314T100000Z
+DTEND:20260314T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:e700b86f831b310526e4e5f9118800cd@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260315T100000Z
 DTEND:20260315T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -208,7 +428,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:3c98c8643131cfe44b160eee01cd7802@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260315T100000Z
 DTEND:20260315T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -217,8 +437,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:7a5729d9e6341902d5b674176f96fc98@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260321T100000Z
+DTEND:20260321T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:89d9a98a6aeb9abdbcd1932a30503d43@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260321T100000Z
+DTEND:20260321T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:08a6c7ccee5f8a91535675f17e7b92f1@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260322T100000Z
 DTEND:20260322T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -228,7 +468,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:3b905b0e3f7b1c36f6beb010d26a97f8@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260322T100000Z
 DTEND:20260322T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -237,8 +477,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:f1f98c53b4c33f3dc5c9691e18a9a482@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260328T100000Z
+DTEND:20260328T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:5ff11b3d918219e19e35dcf765886e3c@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260328T100000Z
+DTEND:20260328T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:b793501a7948ae9ea9dec625a249ddd6@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260329T090000Z
 DTEND:20260329T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -248,7 +508,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:edd8e9a7830650e9eb8e85a95a4a9611@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260329T090000Z
 DTEND:20260329T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -257,8 +517,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:600cfa6e05939597c78fd478e8289f3e@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260404T090000Z
+DTEND:20260404T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:c7d5952b9f3381f2c004a2fa1dfce706@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260404T090000Z
+DTEND:20260404T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:2d0815b075023b8a5900b8c95e453194@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260405T090000Z
 DTEND:20260405T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -268,7 +548,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:f8e39b41412b7543fcd528d10f2c7983@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260405T090000Z
 DTEND:20260405T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -277,8 +557,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:33d535e889bd500f5883990fdaf9ddaf@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260411T090000Z
+DTEND:20260411T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:fa876b3184eb60cce7fcee65846291de@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260411T090000Z
+DTEND:20260411T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:7459ed254c2f6e94b463847a5af85e0e@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260412T090000Z
 DTEND:20260412T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -287,8 +587,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:ab27c3eaee16afe000092f0aedc13f1e@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260418T090000Z
+DTEND:20260418T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:11010e8cb7b2d1e5416182d9a1a14647@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260418T090000Z
+DTEND:20260418T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:8d310715c03e04f62d23dfcfa4bdd283@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260419T090000Z
 DTEND:20260419T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -298,7 +618,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:391f4b560532b5339c55f5349006b9cf@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260419T090000Z
 DTEND:20260419T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -307,8 +627,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:46033f2c2dd14e0db2bac7d04636b1fe@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260425T090000Z
+DTEND:20260425T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:1474924c86f748d5ba7342137c179f79@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260425T090000Z
+DTEND:20260425T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:264656c1771cf98487e1db88df483cd4@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260426T090000Z
 DTEND:20260426T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -318,7 +658,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:2c125c20e82b6c31b8503bea1822d65f@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260426T090000Z
 DTEND:20260426T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -327,8 +667,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:817540f503b3629543d56b8b20121cbb@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260502T090000Z
+DTEND:20260502T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:e7bea3c8847161f40274c26ea1e380a4@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260502T090000Z
+DTEND:20260502T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:d1fd281396d976e2c9e6e001423d4817@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260503T090000Z
 DTEND:20260503T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -338,7 +698,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff1d59b79ffa7b5dbfce84b49fb08e5@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260503T090000Z
 DTEND:20260503T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -347,8 +707,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:f83af458effe0013605109ceae1784e0@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260509T090000Z
+DTEND:20260509T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:944cb2741ef7ffec18e9e833d7eea849@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260509T090000Z
+DTEND:20260509T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:e13e11fcb7cfe8e18c7a95eb0c8df028@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260510T090000Z
 DTEND:20260510T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -358,7 +738,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:43457c13069212b53994a783ce2790ac@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260510T090000Z
 DTEND:20260510T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -367,8 +747,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:f0ae2c93e7ad8dd39eaf12030c11a0dc@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260516T090000Z
+DTEND:20260516T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:6e2780b8e3b7840adc0563911b260ed8@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260517T090000Z
 DTEND:20260517T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -378,7 +768,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:17c34e3710fe6a16bd305eeb3df23acf@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260517T090000Z
 DTEND:20260517T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -387,8 +777,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:151bdf3c9b537c2848c070c6c45365fb@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260523T090000Z
+DTEND:20260523T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:92137e17fbcd389a203e311559bac1c2@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260523T090000Z
+DTEND:20260523T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:aa8ed1d331c8fafbc1d3cee4d672830d@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260524T090000Z
 DTEND:20260524T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -398,7 +808,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:c3666680527af3ad470a1c5537f3cbe4@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260524T090000Z
 DTEND:20260524T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -408,7 +818,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:25676588d18ad147f6ede5f057af7e6d@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260531T090000Z
 DTEND:20260531T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -418,7 +828,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:de454fbae0b745d91bdf36b9aef4f168@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260531T090000Z
 DTEND:20260531T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -427,8 +837,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:12492381877e515272f94898552478d6@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260606T090000Z
+DTEND:20260606T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:03b8c7833c25944f292cde654ead577d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260606T090000Z
+DTEND:20260606T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:2848f3a805b73b6d47b0632aa0cf941b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260607T090000Z
 DTEND:20260607T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -438,7 +868,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:3608fe6029ca28cbbbabff8ba9fce7d9@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260607T090000Z
 DTEND:20260607T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -447,8 +877,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:971ada50b63958704446b05cdf55b8ec@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260613T090000Z
+DTEND:20260613T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:d22b5ac8d64273886867bd4080b44238@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260613T090000Z
+DTEND:20260613T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:38b38b7956a8a561f30598f44f8eb7c7@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260614T090000Z
 DTEND:20260614T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -458,7 +908,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff0376334bfede4be4acaa853eb78b7@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260614T090000Z
 DTEND:20260614T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -467,8 +917,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:13ceafc2cb4da2067fd926d7c08ebeb9@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260620T090000Z
+DTEND:20260620T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:aae366f3bcbe7a618135d6704c5c567d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260620T090000Z
+DTEND:20260620T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:ef76f2de05432f2e74bd4df431235e66@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260621T090000Z
 DTEND:20260621T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -478,7 +948,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:d63e37edcfe76553e3459f27829c5418@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260621T090000Z
 DTEND:20260621T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -488,7 +958,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:8939f871617cc4106e9dd873a8ef6516@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260628T090000Z
 DTEND:20260628T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -498,7 +968,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:6a13c5e6203c3e910acc81d94bcc40db@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260628T090000Z
 DTEND:20260628T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -507,8 +977,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:131ab0c5c8da533ac0ba07c91755aced@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260704T090000Z
+DTEND:20260704T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:9f97b1b351f27e90d1cf37294a48c391@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260704T090000Z
+DTEND:20260704T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:062d4bdbf8ba9aef77bd9ee02d8401eb@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260705T090000Z
 DTEND:20260705T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -518,7 +1008,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:6c15b28cdfd0a3a2e16812b6f500b7a4@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260705T090000Z
 DTEND:20260705T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -527,8 +1017,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:d0dffae34a71c4b94af55119a4daa4fb@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260711T090000Z
+DTEND:20260711T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:3026632c04dd44058ea9dd5a73d01f7d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260711T090000Z
+DTEND:20260711T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:a3ae055d748b1374ad2f3f6408232108@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260712T090000Z
 DTEND:20260712T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -538,7 +1048,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a25291c296d4f9c89b6e365c86d38c@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260712T090000Z
 DTEND:20260712T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -547,8 +1057,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:4e0d9b9d6c92a08dbfa64c861084c2b4@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260718T090000Z
+DTEND:20260718T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:56bfd0a77e37adf3fb2ba9475c874c22@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260718T090000Z
+DTEND:20260718T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:e495098882be515146cdb39523ae91e7@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260719T090000Z
 DTEND:20260719T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -558,7 +1088,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:f5459e9e0ba8d2560f7deae9274ab35e@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260719T090000Z
 DTEND:20260719T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -567,8 +1097,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:ef2bc760c2a60f06433c1b1ed699666d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260725T090000Z
+DTEND:20260725T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:340abd3faf03c38d96d0ab6b660c7027@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260726T090000Z
 DTEND:20260726T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -578,7 +1118,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:35d6b53e8c8e5964ce2b26640c1f83d7@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260726T090000Z
 DTEND:20260726T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -587,8 +1127,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:ee20e95b22f5bf5af875cb098cfb3da2@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260801T090000Z
+DTEND:20260801T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
 UID:09ca4e3fbd34efe1332a9f936ea77496@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260802T090000Z
 DTEND:20260802T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -598,7 +1148,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:1cb9f9fb04c9a9e19f8b550ff98c9d8b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260802T090000Z
 DTEND:20260802T110000Z
 SUMMARY:Café Philo Bastille · Le QG (ciné-débat)
@@ -607,8 +1157,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:f0aba68277a9bbb9607ebfac16d2d8c2@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260808T090000Z
+DTEND:20260808T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:297ab28cce524d180594674d1dd46e62@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260808T090000Z
+DTEND:20260808T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:3674806e34da9618b363067b9a028f55@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260809T090000Z
 DTEND:20260809T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -618,7 +1188,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:0dcd0816363eb4a8e9650e4c51353005@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260809T090000Z
 DTEND:20260809T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -627,8 +1197,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:0c31978ef81fe5d94a39da70ba69f957@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260815T090000Z
+DTEND:20260815T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:907065d51cbe2ca8936ebe35760b917b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260816T090000Z
 DTEND:20260816T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -638,7 +1218,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:9008895f13c294fda7959c922715c368@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260816T090000Z
 DTEND:20260816T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -647,8 +1227,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:89e942b889129e069670e53fcab2f637@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260822T090000Z
+DTEND:20260822T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:4ca582894341fe4726f69bdab0a3f4d6@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260823T090000Z
 DTEND:20260823T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -658,7 +1248,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fd074f495968b277c79bdd933a7db2@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260823T090000Z
 DTEND:20260823T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -667,8 +1257,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:8a96c124d4c4fbff1ceea6990b4f67da@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260829T090000Z
+DTEND:20260829T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:61569d23af80e1e1dc70fda94ff5c010@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260830T090000Z
 DTEND:20260830T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -678,7 +1278,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:5de4735d74d8e75204cd8a0b057cf39a@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260830T090000Z
 DTEND:20260830T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -687,8 +1287,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:1f1aa2316f4e3f8799a23171e5f994e4@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260905T090000Z
+DTEND:20260905T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
 UID:b8719964fed0f33919b3114b14ebdc1b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260906T090000Z
 DTEND:20260906T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -698,7 +1308,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:eb43e78b2c7be55d27cce9a25bf68523@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260906T090000Z
 DTEND:20260906T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -707,8 +1317,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:a36d2325007f524fde94e7becf5534d9@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260912T090000Z
+DTEND:20260912T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:54d67db5f6f5bf94cf4a02e69ebd5470@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260912T090000Z
+DTEND:20260912T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:8d9a8f7ef0842142c790cac9bcc63e0c@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260913T090000Z
 DTEND:20260913T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -718,7 +1348,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:dd6c231b0f05cd7148cb6592d72fe448@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260913T090000Z
 DTEND:20260913T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -727,8 +1357,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:b24e5ef05f45f49592aa5a8db1053378@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260919T090000Z
+DTEND:20260919T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:a32d3879ca9877ae8fd3646ab222155a@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260919T090000Z
+DTEND:20260919T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:526a3cd54c91a015965eed49b4ffc093@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260920T090000Z
 DTEND:20260920T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -738,7 +1388,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:f200cdf59d4e07c686e4f6622d1b18f9@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260920T090000Z
 DTEND:20260920T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -747,8 +1397,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:534f3a082e2d6e6c33b0294d0fb5a265@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20260926T090000Z
+DTEND:20260926T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:01f34e040df6f4b768c0578893e8e6d9@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260927T090000Z
 DTEND:20260927T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -758,7 +1418,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:c82108489de1723a1f1f35bf44b613d1@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20260927T090000Z
 DTEND:20260927T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -767,8 +1427,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:1ee6beff5519ec515e1b925101e200db@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261003T090000Z
+DTEND:20261003T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
 UID:49711ba6d9208bf5cc9d16f42ba8cf7c@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261004T090000Z
 DTEND:20261004T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -778,7 +1448,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:b669403ee3fe798496a30d29cac1cd8f@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261004T090000Z
 DTEND:20261004T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -787,8 +1457,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:d2f4699787eb8c4fc82c9b7b5431fe5a@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261010T090000Z
+DTEND:20261010T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:0b142d41c74fbb4baa5eb93ad84a6f02@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261010T090000Z
+DTEND:20261010T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:a4f22fac7bd5ac56e99b97d196e1588e@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261011T090000Z
 DTEND:20261011T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -798,7 +1488,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:b4e52e75f1027b95abb485deb8397e40@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261011T090000Z
 DTEND:20261011T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -807,8 +1497,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:f833e5e5b9256d9b2b34532f5688deae@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261017T090000Z
+DTEND:20261017T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:55f5f0d3f105962eb8c2796927697465@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261017T090000Z
+DTEND:20261017T110000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:7f182de78299dc57f14083efdb56ed89@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261018T090000Z
 DTEND:20261018T110000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -818,7 +1528,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:13113e2b9a52bf7422890af38e09b3a8@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261018T090000Z
 DTEND:20261018T110000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -827,8 +1537,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:8a94b7b839a75a35ba8192ef8d4d470d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261024T090000Z
+DTEND:20261024T110000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
 UID:5105f57646afd8e96683c514db1be2d6@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261025T100000Z
 DTEND:20261025T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -838,7 +1558,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:a2509538df35ca6288d68748f4708658@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261025T100000Z
 DTEND:20261025T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -847,8 +1567,18 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:184b085897a49bc0122e7b73da3db9f1@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261031T100000Z
+DTEND:20261031T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:f5bbb98de38acb699f81398032774f8c@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261101T100000Z
 DTEND:20261101T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -858,7 +1588,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:7e1f080f692c9561a00fe225cd9fc183@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261101T100000Z
 DTEND:20261101T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -867,8 +1597,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:a2ae40c77959933d09268639641857eb@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261107T100000Z
+DTEND:20261107T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:1226c0f2f859b9d13a36f2488a1b886e@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261107T100000Z
+DTEND:20261107T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:18912bdc6a444f47e7b1f6c352a40fa8@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261108T100000Z
 DTEND:20261108T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -878,7 +1628,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:acf62a34cae8dc17e6de953f84d9b99b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261108T100000Z
 DTEND:20261108T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -887,8 +1637,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:4532b7b10c5f1ed37e7f22d483ff016d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261114T100000Z
+DTEND:20261114T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:c9ffd3e362555b1e37f772cb3c2b464b@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261114T100000Z
+DTEND:20261114T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:16472835cf3a2631c3e407bce8e04661@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261115T100000Z
 DTEND:20261115T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -898,7 +1668,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:2aee01fc4904f04111ec89e8d46ae8c1@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261115T100000Z
 DTEND:20261115T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -907,8 +1677,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:06be09e728a477df1689b823b89ff8cc@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261121T100000Z
+DTEND:20261121T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:a875a65921cd7c7f37967c123209049f@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261121T100000Z
+DTEND:20261121T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:e2c58f6703217c2b1573439e71073a3f@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261122T100000Z
 DTEND:20261122T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -918,7 +1708,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:297210e66312157d32b6d03a2b1aa356@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261122T100000Z
 DTEND:20261122T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -927,8 +1717,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:f9b43d5823b509ce622c36b6d5032804@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261128T100000Z
+DTEND:20261128T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:24f66557a3d30c0dad8b87bf00d216d5@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261128T100000Z
+DTEND:20261128T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:15d72a0272d559a99f41820eb26bb275@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261129T100000Z
 DTEND:20261129T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -938,7 +1748,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:78fdc5c5f439b48ee9c801191493fab3@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261129T100000Z
 DTEND:20261129T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -947,8 +1757,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:790f272aeba512c3c217ff433df6cb4e@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261205T100000Z
+DTEND:20261205T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:69790d83004e91fafe85ce4e882834fc@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261205T100000Z
+DTEND:20261205T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:9da41739b8280a1862eb9d7640e9b79d@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261206T100000Z
 DTEND:20261206T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -958,7 +1788,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:c9e3a0dc9aa211eb71e9d3b882864b26@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261206T100000Z
 DTEND:20261206T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -967,8 +1797,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:6d5c51f6a79a48dd114142c091960ed0@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261212T100000Z
+DTEND:20261212T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:8c4a57a4370232141894efe1d4cdcea8@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261212T100000Z
+DTEND:20261212T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:c97144cf91a14370973c1dd28ba3661d@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261213T100000Z
 DTEND:20261213T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -978,7 +1828,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:99f84cc4ced72d9a649d1630adac732a@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261213T100000Z
 DTEND:20261213T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -987,8 +1837,28 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
+UID:555cd89d055fe902d6cdd945b54b0732@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261219T100000Z
+DTEND:20261219T120000Z
+SUMMARY:Café Philo Bastille · Les Associés
+LOCATION:Café Les Associés\, 50 boulevard de la Bastille\, 75012 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Les Associés.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Les Associés
+END:VEVENT
+BEGIN:VEVENT
+UID:0a0ab1b3063ee4047b237e7ddcdfb8fc@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261219T100000Z
+DTEND:20261219T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:f0441fd54c9017cf532fb677ecbc8282@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261220T100000Z
 DTEND:20261220T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -998,7 +1868,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:76553cf25a2c57c947f81f17484d4b61@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261220T100000Z
 DTEND:20261220T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -1008,7 +1878,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:53ed1431103da7e162d83973c5bfa3ab@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261223T180000Z
 DTEND:20261223T203000Z
 SUMMARY:Practical Philosophy Meetup - Hors série Noël 🎅
@@ -1017,8 +1887,18 @@ DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Par
 URL:https://www.meetup.com/practical-philosophy-paris/events/317852420/
 END:VEVENT
 BEGIN:VEVENT
+UID:f1e2861176dbbb9455bd9cc6eea9091a@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20261226T100000Z
+DTEND:20261226T120000Z
+SUMMARY:Café Philo Bastille · Le QG
+LOCATION:Café Le QG\, 32 rue de la Roquette\, 75011 Paris
+DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg
+URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
+END:VEVENT
+BEGIN:VEVENT
 UID:7ee6ba6488fb8e40015d8dde659546d2@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261227T100000Z
 DTEND:20261227T120000Z
 SUMMARY:Café Philo Bastille · Les Associés
@@ -1028,7 +1908,7 @@ URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations
 END:VEVENT
 BEGIN:VEVENT
 UID:8c059e454e35b60b0bb9159058866749@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20261227T100000Z
 DTEND:20261227T120000Z
 SUMMARY:Café Philo Bastille · Le QG
@@ -1037,18 +1917,8 @@ DESCRIPTION:Café Philo Bastille\, séance à Le QG.\nProgramme : https://cafeph
 URL:https://cafephilobastille.exprimetoi.net/t708-calendrier-2026-des-animations-aux-associes-et-au-qg#Le QG
 END:VEVENT
 BEGIN:VEVENT
-UID:872346d968edb529488a06caa1eb8cb0@conferences
-DTSTAMP:20261218T102655Z
-DTSTART:20261230T180000Z
-DTEND:20261230T180100Z
-SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
-LOCATION:
-DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes !\n\nJe m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université.…\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317852540/
-URL:https://www.meetup.com/practical-philosophy-paris/events/317852540/
-END:VEVENT
-BEGIN:VEVENT
 UID:859455ba0bdac7cb73f4396ef8608b11@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270106T180000Z
 DTEND:20270106T200000Z
 SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
@@ -1057,18 +1927,8 @@ DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Par
 URL:https://www.meetup.com/practical-philosophy-paris/events/317186373/
 END:VEVENT
 BEGIN:VEVENT
-UID:6cdfc5e6f9e735d2d24bd6b7c7dc4272@conferences
-DTSTAMP:20261218T102655Z
-DTSTART:20270106T180000Z
-DTEND:20270106T180100Z
-SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
-LOCATION:
-DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes !\n\nJe m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université.…\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317852541/
-URL:https://www.meetup.com/practical-philosophy-paris/events/317852541/
-END:VEVENT
-BEGIN:VEVENT
 UID:90708c6be9a79424fd555e9298adfe10@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
 SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
@@ -1077,18 +1937,8 @@ DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Par
 URL:https://www.meetup.com/practical-philosophy-paris/events/317285923/
 END:VEVENT
 BEGIN:VEVENT
-UID:70e0873d653d90c1a6826159441d654f@conferences
-DTSTAMP:20261218T102655Z
-DTSTART:20270113T180000Z
-DTEND:20270113T180100Z
-SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
-LOCATION:
-DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes !\n\nJe m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université.…\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317852542/
-URL:https://www.meetup.com/practical-philosophy-paris/events/317852542/
-END:VEVENT
-BEGIN:VEVENT
 UID:6e2f06bff9da718dfc29574404c5e6c5@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270120T180000Z
 DTEND:20270120T200000Z
 SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
@@ -1097,18 +1947,8 @@ DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Par
 URL:https://www.meetup.com/practical-philosophy-paris/events/317285927/
 END:VEVENT
 BEGIN:VEVENT
-UID:bd0989111f0baa0d5790b7ea626ef1d9@conferences
-DTSTAMP:20261218T102655Z
-DTSTART:20270120T180000Z
-DTEND:20270120T180100Z
-SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
-LOCATION:
-DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes !\n\nJe m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université.…\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317852543/
-URL:https://www.meetup.com/practical-philosophy-paris/events/317852543/
-END:VEVENT
-BEGIN:VEVENT
 UID:5337847765ad205d4bfdca0c1f9356f6@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270120T183000Z
 DTEND:20270120T200000Z
 SUMMARY:Atelier de philosophie pratique
@@ -1118,7 +1958,7 @@ URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317741753/
 END:VEVENT
 BEGIN:VEVENT
 UID:4888656ba35340cedcbdcc4b9786b2d2@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270127T180000Z
 DTEND:20270127T200000Z
 SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
@@ -1127,18 +1967,8 @@ DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Par
 URL:https://www.meetup.com/practical-philosophy-paris/events/317285930/
 END:VEVENT
 BEGIN:VEVENT
-UID:338ca53c0ad0f37436ea7d36331ea966@conferences
-DTSTAMP:20261218T102655Z
-DTSTART:20270127T180000Z
-DTEND:20270127T180100Z
-SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
-LOCATION:
-DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes !\n\nJe m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université.…\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317852544/
-URL:https://www.meetup.com/practical-philosophy-paris/events/317852544/
-END:VEVENT
-BEGIN:VEVENT
 UID:1e0bee68322e4ba33bd3633409ef7c8b@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270127T183000Z
 DTEND:20270127T200000Z
 SUMMARY:Atelier de philosophie pratique
@@ -1148,7 +1978,7 @@ URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317741770/
 END:VEVENT
 BEGIN:VEVENT
 UID:e4be0cbe7897a7fa5bbc7c6212b0bc68@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270129T183000Z
 DTEND:20270129T200000Z
 SUMMARY:Être vivant parmi les vivants - Perspectives métaphysiques et mystiques
@@ -1157,8 +1987,18 @@ DESCRIPTION:Meetup Paris Philosophie\n\nGroupe Meetup Paris Philosophie\nAvec Ta
 URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/316762192/
 END:VEVENT
 BEGIN:VEVENT
+UID:a79fd7c83284fdb65668e3b69c572f44@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20270203T180000Z
+DTEND:20270203T200000Z
+SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
+LOCATION:
+DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes ! Je m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université. …\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317285932/
+URL:https://www.meetup.com/practical-philosophy-paris/events/317285932/
+END:VEVENT
+BEGIN:VEVENT
 UID:aa04bdbe25927319889f2bd01f5bfd3a@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270203T183000Z
 DTEND:20270203T200000Z
 SUMMARY:Atelier de philosophie pratique
@@ -1167,8 +2007,28 @@ DESCRIPTION:Meetup Paris Philosophie\n\nGroupe Meetup Paris Philosophie\n### Tou
 URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317741775/
 END:VEVENT
 BEGIN:VEVENT
+UID:906857fe595ecc04f2e57ac406bf16f2@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20270210T180000Z
+DTEND:20270210T200000Z
+SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
+LOCATION:
+DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes ! Je m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université. …\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317285933/
+URL:https://www.meetup.com/practical-philosophy-paris/events/317285933/
+END:VEVENT
+BEGIN:VEVENT
+UID:5a31b7a2596ede25563b2aa0feb4cdef@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20270217T180000Z
+DTEND:20270217T200000Z
+SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
+LOCATION:
+DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes ! Je m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université. …\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317285941/
+URL:https://www.meetup.com/practical-philosophy-paris/events/317285941/
+END:VEVENT
+BEGIN:VEVENT
 UID:3d0e8d71c5ed687ecc05ff4e14202815@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270223T183000Z
 DTEND:20270223T203000Z
 SUMMARY:Qu'est-ce que la philo pratique ? [ATELIER DÉCOUVERTE]
@@ -1177,8 +2037,18 @@ DESCRIPTION:Meetup Paris Philosophie\n\nGroupe Meetup Paris Philosophie\n***[Env
 URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317871909/
 END:VEVENT
 BEGIN:VEVENT
+UID:e62204012d0b89cf1fe2b5a8a5e1f1ab@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20270224T180000Z
+DTEND:20270224T200000Z
+SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
+LOCATION:
+DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes ! Je m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université. …\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317285943/
+URL:https://www.meetup.com/practical-philosophy-paris/events/317285943/
+END:VEVENT
+BEGIN:VEVENT
 UID:4f3f65b5989a88b11754f0061c4a7c3d@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270302T183000Z
 DTEND:20270302T203000Z
 SUMMARY:Qu'est-ce que la philo pratique ? [ATELIER DÉCOUVERTE]
@@ -1187,8 +2057,18 @@ DESCRIPTION:Meetup Paris Philosophie\n\nGroupe Meetup Paris Philosophie\n***[Env
 URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317871905/
 END:VEVENT
 BEGIN:VEVENT
+UID:0d274e460c9b84d9430fa3d17416169d@conferences
+DTSTAMP:20261219T095711Z
+DTSTART:20270303T180000Z
+DTEND:20270303T200000Z
+SUMMARY:Practical Philosophy Meetup - Paris 🇫🇷
+LOCATION:
+DESCRIPTION:Practical Philosophy Club - Paris\n\nPractical Philosophy Club - Paris 🇫🇷\nBonjour à tous.tes ! Je m'appelle Emma\, je suis l'organisatrice Practical Philosophy Paris :)\n\nPractical Philosophy est un mouvement né au Mexique et qui est présent partout dans le monde aujourd'hui. J'ai découvert Practical Philosophy au Canada et j'ai tellement aimé que j'ai décidé de l'importer à Paris (il y a aussi une branche à Lyon si vous n'êtes pas de la région).\n\n**🏛️ C’EST QUOI\, LA PRACTICAL PHILOSOPHY ?**\n\nPractical philosophy\, c’est un rendez-vous hebdomadaire où des esprits curieux se retrouvent pour creuser un sujet\, affûter leur façon de s’exprimer et tisser des liens. Pas besoin d’être un pro de la philo pour participer\, tout le monde est le bienvenu ! 😎\n\nL’idée\, c’est que la philosophie\, ce n’est pas juste pour les profs d’université. …\n\nLien : https://www.meetup.com/practical-philosophy-paris/events/317285945/
+URL:https://www.meetup.com/practical-philosophy-paris/events/317285945/
+END:VEVENT
+BEGIN:VEVENT
 UID:576f820c5e0f09e2dfd319ae3631a248@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270309T183000Z
 DTEND:20270309T203000Z
 SUMMARY:Qu'est-ce que la philo pratique ? [ATELIER DÉCOUVERTE]
@@ -1198,7 +2078,7 @@ URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317871912/
 END:VEVENT
 BEGIN:VEVENT
 UID:1f4b77a3bb313b8f49c3ca803abc611e@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270317T183000Z
 DTEND:20270317T203000Z
 SUMMARY:Qu'est-ce que la philo pratique ? [ATELIER DÉCOUVERTE]
@@ -1208,7 +2088,7 @@ URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317871917/
 END:VEVENT
 BEGIN:VEVENT
 UID:d73ea13ae99ebd8caa0048a5135f456e@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270324T183000Z
 DTEND:20270324T203000Z
 SUMMARY:Qu'est-ce que la philo pratique ? [ATELIER DÉCOUVERTE]
@@ -1218,7 +2098,7 @@ URL:https://www.meetup.com/groupe-meetup-paris-philosophie/events/317871931/
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e5c01059754d62d07f1a25e16fc0ba@conferences
-DTSTAMP:20261218T102655Z
+DTSTAMP:20261219T095711Z
 DTSTART:20270331T173000Z
 DTEND:20270331T193000Z
 SUMMARY:Qu'est-ce que la philo pratique ? [ATELIER DÉCOUVERTE]

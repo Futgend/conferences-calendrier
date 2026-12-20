@@ -7,28 +7,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:7231c47323f56a065a249b9bc4a33fa8@conferences
-DTSTAMP:20261219T095712Z
-DTSTART:20261219T140000Z
-DTEND:20261219T160000Z
-SUMMARY:Théâtre d’impro 🚀 - by Kpten Impro
-LOCATION:
-DESCRIPTION:Ateliers de théâtre d'improvisation (Kpten Impro)\n\nAteliers de théâtre d’improvisation 🎬🚀\nAtelier d’impro\n\nDécouvre les joies de l'impro\, optimise ta créativité et libère ton potentiel !\n\nL'improvisation théâtrale est un excellent outil de développement personnel et une formidable aventure collective !\n\nSi tu as envie de [re]découvrir l'impro dans un cadre ludique et bienveillant cet atelier est fait pour toi !\n\nCes séances sont ouvertes à tous\, débutants\, intermédiaires\, confirmés.\n\nL'atelier se déroule en 2 heures\, au programme :\n\nDes échauffements dynamiques pour être à l’aise rapidement avec le groupe.\n\nLa gestion du stress et le lâcher prise\,\n\nDes jeux ludiques pour construire avec ses partenaires des histoires éphémères\,\n\nDu rire\, du [Fun] et des rencontres …\n\nInfos pratiques :\n\n- Nombre de participants limité\n\n- Prévoir une tenue co…\n\nLien : https://www.meetup.com/meetup-group-fcufnrue/events/317778003/
-URL:https://www.meetup.com/meetup-group-fcufnrue/events/317778003/
-END:VEVENT
-BEGIN:VEVENT
-UID:b4c3039c0277e17c51fe32e249ce8354@conferences
-DTSTAMP:20261219T095712Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
-SUMMARY:Théâtre d’impro 🚀 - by Kpten Impro - répét
-LOCATION:
-DESCRIPTION:Ateliers de théâtre d'improvisation (Kpten Impro)\n\nAteliers de théâtre d’improvisation 🎬🚀\nAtelier d’impro\n\nDécouvre les joies de l'impro\, optimise ta créativité et libère ton potentiel !\n\nL'improvisation théâtrale est un excellent outil de développement personnel et une formidable aventure collective !\n\nSi tu as envie de [re]découvrir l'impro dans un cadre ludique et bienveillant cet atelier est fait pour toi !\n\nCes séances sont ouvertes à tous\, débutants\, intermédiaires\, confirmés.\n\nL'atelier se déroule en 2 heures\, au programme :\n\nDes échauffements dynamiques pour être à l’aise rapidement avec le groupe.\n\nLa gestion du stress et le lâcher prise\,\n\nDes jeux ludiques pour construire avec ses partenaires des histoires éphémères\,\n\nDu rire\, du [Fun] et des rencontres …\n\nInfos pratiques :\n\n- Nombre de participants limité\n\n- Prévoir une tenue co…\n\nLien : https://www.meetup.com/meetup-group-fcufnrue/events/317778005/
-URL:https://www.meetup.com/meetup-group-fcufnrue/events/317778005/
-END:VEVENT
-BEGIN:VEVENT
 UID:aa69d879781645c498bf61e50a9580da@conferences
-DTSTAMP:20261219T095712Z
+DTSTAMP:20261220T100044Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:Théâtre d’impro 🚀 - by Kpten Impro
@@ -38,7 +18,7 @@ URL:https://www.meetup.com/meetup-group-fcufnrue/events/317778011/
 END:VEVENT
 BEGIN:VEVENT
 UID:d8e9d2b010b1254729f8a31e9f027ff7@conferences
-DTSTAMP:20261219T095712Z
+DTSTAMP:20261220T100044Z
 DTSTART:20261226T140000Z
 DTEND:20261226T160000Z
 SUMMARY:Théâtre d’impro 🚀 - by Kpten Impro

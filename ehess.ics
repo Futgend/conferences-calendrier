@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:015031ac8a7ddea9aa3ceb1b4016c799@conferences
-DTSTAMP:20261222T111737Z
+DTSTAMP:20261223T112046Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270108
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -18,17 +18,17 @@ URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm-pens
 END:VEVENT
 BEGIN:VEVENT
 UID:745c9fe98756fa813019840860ffdf3d@conferences
-DTSTAMP:20261222T111737Z
+DTSTAMP:20261223T112046Z
 DTSTART:20270105T133000Z
 DTEND:20270105T153000Z
 SUMMARY:Regards sur le monde - Habiter un territoire abîmé
 LOCATION:Campus Condorcet - Recherche Nord 14 cours des Humanités\, 93322 Aubervilliers cedex
-DESCRIPTION:Catégorie : Débat\, Séminaire\nLa séance sera consacrée au livre de Sophie Houdart\, Ce territoire qui comme une pulsation… Modérateur : Mohamed Belhadj (CéSor) Présentateurs : Caroline Callard (CéSor) et Yannick Barthe (CESPRA) Bâtiment de recherche Nord\, salle 3.001 (3e étage)\nLien : https://www.ehess.fr/jcms/338488_JEvent/fr/regards-sur-le-monde-habiter-un-territoire-abime
+DESCRIPTION:Catégorie : Débat\, Séminaire\nCette séance "Habiter un territoire abîmé" du séminaire CéSor-Cespra "Regards sur le monde" sera consacrée au livre de Sophie Houdart\, Ce territoire qui comme une pulsation… Modérateur : Mohamed Belhadj (CéSor) Présentateurs : Caroline Callard (CéSor) et Yannick Barthe (CESPRA) Bâtiment de recherche\nLien : https://www.ehess.fr/jcms/338488_JEvent/fr/regards-sur-le-monde-habiter-un-territoire-abime
 URL:https://www.ehess.fr/jcms/338488_JEvent/fr/regards-sur-le-monde-habiter-un-territoire-abime
 END:VEVENT
 BEGIN:VEVENT
 UID:5d662603bb1758459bbb2b98e41be7c5@conferences
-DTSTAMP:20261222T111737Z
+DTSTAMP:20261223T112046Z
 DTSTART:20270119T163000Z
 DTEND:20270119T183000Z
 SUMMARY:"La sociologie aux risques de l’Afrique épistémique"\, de Rémy Bazenguissa Ganga
@@ -38,22 +38,32 @@ URL:https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-de-l-a
 END:VEVENT
 BEGIN:VEVENT
 UID:09ac2c8305aeff12894e7eeb1a18540b@conferences
-DTSTAMP:20261222T111737Z
+DTSTAMP:20261223T112046Z
 DTSTART:20270121T163000Z
 DTEND:20270121T193000Z
 SUMMARY:Voix aux chapitres autour de Pierre Bourdieu #1
 LOCATION:EHESS - Paris 54 boulevard Raspail\, 75006 Paris
-DESCRIPTION:Catégorie : Rencontre\nAccès : Entrée libre\nCette séance spéciale de Voix aux chapitres est organisée dans le cadre d'un cycle inédit autour de Pierre Bourdieu. Elle est consacrée au livre Le déracinement. La crise de l’agriculture traditionnelle en Algérie (1964\, Éditions de minuit) de Pierre Bourdieu et se tient jeudi 21 Janvier à 17h30 à l\nLien : https://www.ehess.fr/jcms/338959_JEvent/fr/voix-aux-chapitres-autour-de-pierre-bourdieu-1
+DESCRIPTION:Catégorie : Rencontre\nAccès : Entrée libre\nCette séance spéciale de Voix aux chapitres est organisée dans le cadre d'un cycle inédit autour de Pierre Bourdieu. Elle est consacrée au livre Le déracinement. La crise de l’agriculture traditionnelle en Algérie (1964\, Éditions de minuit) de Pierre Bourdieu et Abdelmalek Sayad\, et se tient jeudi 2\nLien : https://www.ehess.fr/jcms/338959_JEvent/fr/voix-aux-chapitres-autour-de-pierre-bourdieu-1
 URL:https://www.ehess.fr/jcms/338959_JEvent/fr/voix-aux-chapitres-autour-de-pierre-bourdieu-1
 END:VEVENT
 BEGIN:VEVENT
 UID:d85dd13dc2c615f5ac9db2663d945f10@conferences
-DTSTAMP:20261222T111737Z
+DTSTAMP:20261223T112046Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270611
 SUMMARY:Exposition Bourdieu\, In Fieri
 LOCATION:EHESS - Paris 54 boulevard Raspail\, 75006 Paris
 DESCRIPTION:Catégorie : Exposition\nAccès : Entrée libre\nOrganisé par le Centre européen de sociologie et de science politique (CESSP)\, en partenariat avec l’École des hautes études en sciences sociales (EHESS)\, la Fondation Maison des sciences de l’homme (FMSH)\, le CNRS\, l’Univ. Paris 1 Panthéon Sorbonne et le Campus Condorcet Cette exposition s’inscrit \nLien : https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri
 URL:https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8bda1b87e95d8d30cb91a70f5f1b0a@conferences
+DTSTAMP:20261223T112046Z
+DTSTART:20270127T163000Z
+DTEND:20270127T193000Z
+SUMMARY:Voix aux chapitres autour de Pierre Bourdieu #2
+LOCATION:EHESS - Paris 54 boulevard Raspail\, 75006 Paris
+DESCRIPTION:Catégorie : Rencontre\nAccès : Entrée libre\nCette séance spéciale de Voix aux chapitres est organisée dans le cadre d'un cycle inédit autour de Pierre Bourdieu. Elle est consacrée au livre Combattre en sociologue. Pierre Bourdieu et Abdelmalek Sayad dans une guerre de libération (Algérie\, 1958-1964) (2022\, Agone) de Amín Pérez et se tient mer\nLien : https://www.ehess.fr/jcms/339900_JEvent/fr/voix-aux-chapitres-autour-de-pierre-bourdieu-2
+URL:https://www.ehess.fr/jcms/339900_JEvent/fr/voix-aux-chapitres-autour-de-pierre-bourdieu-2
 END:VEVENT
 END:VCALENDAR

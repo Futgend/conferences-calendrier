@@ -7,18 +7,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:6c8ef265327d4d440139e904718f3983@conferences
-DTSTAMP:20270101T123021Z
-DTSTART:20270101T140000Z
-DTEND:20270101T183000Z
-SUMMARY:Jour férié = Aprèm jeux de société (vendredi)
-LOCATION:
-DESCRIPTION:Au Bonheur des Jeux de Société\n\nAu Bonheur Des Jeux de Société\nUn après-midi fun et convivial autour des jeux de société :).\n\n(Il y aura peut-être du chocolat aussi.)\n\nVenez seul(e) ou en binôme et on formera des groupes sur place !\n\nPrix d'entrée du café-jeux à 12€\, dont une boisson comprise et des jeux à volonté.\n\nPas besoin d'arriver pile à 15h pour ceux qui veulent venir en cours d'après-midi\, mais nous ne pouvons garantir les places que jusqu'à 16h\, ensuite ça dépendra de l'affluence :)\n\nLien : https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317468426/
-URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317468426/
-END:VEVENT
-BEGIN:VEVENT
 UID:c8a9e70471cc7587e7bf9e4c8ea259bf@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270102T140000Z
 DTEND:20270102T203000Z
 SUMMARY:Aprem Jeux de Société (samedi)
@@ -28,7 +18,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317719375/
 END:VEVENT
 BEGIN:VEVENT
 UID:c9dc9f48d068c014e3bda0ad79be5dd1@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270103T140000Z
 DTEND:20270103T190000Z
 SUMMARY:Après-Midi Jeux de Société
@@ -38,7 +28,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317567200/
 END:VEVENT
 BEGIN:VEVENT
 UID:d1fc565c979768c532dacc09d90ee29b@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270104T173000Z
 DTEND:20270104T213000Z
 SUMMARY:Soirée Jeux de Société (lundi)
@@ -48,7 +38,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317837942/
 END:VEVENT
 BEGIN:VEVENT
 UID:fffdeff71f27aaa2a99edb64524f68ba@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270105T173000Z
 DTEND:20270105T213000Z
 SUMMARY:Soirée Jeux Initiés (mardi)
@@ -58,7 +48,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317850520/
 END:VEVENT
 BEGIN:VEVENT
 UID:4e40d9206bd16331831fac937e016106@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270106T173000Z
 DTEND:20270106T193000Z
 SUMMARY:Soirée Prototypes et Jeux de Société
@@ -68,7 +58,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317983397/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ad2027941f515cab822c6c5be346fb3@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270107T173000Z
 DTEND:20270107T213000Z
 SUMMARY:Board Games in English / Jeux en Anglais
@@ -78,7 +68,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317723937/
 END:VEVENT
 BEGIN:VEVENT
 UID:439033070610036524ce8506b7e00655@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270108T173000Z
 DTEND:20270108T193000Z
 SUMMARY:Soirée Jeux de Société (vendredi)
@@ -88,7 +78,7 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317700509/
 END:VEVENT
 BEGIN:VEVENT
 UID:0131e149e48d4f00f5802be8b82fdb6f@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270109T140000Z
 DTEND:20270109T203000Z
 SUMMARY:Aprem Jeux de Société (samedi)
@@ -98,12 +88,22 @@ URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317597819/
 END:VEVENT
 BEGIN:VEVENT
 UID:412debf62588559b50c14d915f16a95c@conferences
-DTSTAMP:20270101T123021Z
+DTSTAMP:20270102T111631Z
 DTSTART:20270110T140000Z
 DTEND:20270110T190000Z
 SUMMARY:Après-Midi Jeux de Société
 LOCATION:
 DESCRIPTION:Au Bonheur des Jeux de Société\n\nAu Bonheur Des Jeux de Société\nUn dimanche après-midi fun et convivial autour des jeux de société :)\n\nVenez seul(e) ou en binôme et on formera des groupes sur place !\n\nPrix d'entrée du café-jeux à 12 €\, dont une boisson comprise et des jeux à volonté.\n\n! Attention !\nNous réservons vos places jusqu'à 15h30\, ensuite ce sera uniquement en fonction de l'affluence au café.\nPar ailleurs\, pensez à vous désinscrire si vous savez que vous ne venez pas\, par respect pour nous et les participants en liste d'attente.\n\nMerci :)\n\nLien : https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317893320/
 URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317893320/
+END:VEVENT
+BEGIN:VEVENT
+UID:7da045d9b437768d2383fc52e64f77e0@conferences
+DTSTAMP:20270102T111631Z
+DTSTART:20270111T173000Z
+DTEND:20270111T213000Z
+SUMMARY:Soirée Jeux de Société (lundi)
+LOCATION:
+DESCRIPTION:Au Bonheur des Jeux de Société\n\nAu Bonheur Des Jeux de Société\nUne soirée jeux de société pour rencontrer de nouvelles personnes !\n\nVenez seul(e) ou en binôme et on formera des groupes sur place !\n\nPrix d'entrée du café-jeux à 12 €\, dont une boisson comprise et des jeux à volonté.\n\n! Attention !\nNous réservons vos places jusqu'à 19h\, ensuite ce sera uniquement en fonction de l'affluence au café.\n\nPar ailleurs\, pensez à vous désinscrire si vous savez que vous ne venez pas\, par respect pour nous et les participants en liste d'attente.\n\nMerci :)\n\nLien : https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317922256/
+URL:https://www.meetup.com/au-bonheur-des-jeux-de-societe/events/317922256/
 END:VEVENT
 END:VCALENDAR
